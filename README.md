@@ -55,18 +55,7 @@ flowchart LR
     B --> G["Audit Log"]
 ```
 
-## Why This Is A Strong Portfolio Project
-
-- Shows workflow design instead of only analytics or forms
-- Demonstrates understanding of maintenance operations, downtime reduction, and coordination between teams
-- Reflects production-minded thinking through auth hooks, deploy assets, backups, and CI
-- Fits well for industrial software, internal tools, reliability, and operations roles
-
-## Portfolio Screenshots
-
 ![Maintenance workflow dashboard](assets/ticket-dashboard.png)
-
-Additional capture ideas are listed in [assets/README.md](assets/README.md).
 
 ## Run Locally
 
